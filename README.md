@@ -1,7 +1,7 @@
 # Link Sanitiser #
 YouTube and Twitter/X/Xhitter puts trackers into their share links. 
 
-This 3 line Python code lets you get rid of it instantly. 
+This 3 line Python code lets you get rid of it instantly. (outdated, refer to the json within the zip file for latest)
 
 Also, if using Android, the shortcuts files allow for 2 to 3 clicks cleaning if the app, HTTP Shortcuts is installed.
 
